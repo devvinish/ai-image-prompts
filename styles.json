@@ -1,0 +1,349 @@
+{
+  "subject": "A woman reading a book at a small cafe table beside a window",
+  "categories": [
+    "Photography",
+    "Painting",
+    "Illustration",
+    "Anime and Cartoon",
+    "3D and Digital",
+    "Retro and Sci-Fi"
+  ],
+  "styles": [
+    {
+      "id": "cinematic-film-still",
+      "name": "Cinematic Film Still",
+      "cat": "Photography",
+      "use": "Movie-like scenes, thumbnails and story shots",
+      "prompt": "Cinematic film still, shot on an anamorphic lens with shallow depth of field, soft teal and orange color grade, motivated practical lighting with gentle haze, subtle 35mm film grain, natural skin tones, wide composition with clear foreground and background separation, moody and realistic"
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour Photo",
+      "cat": "Photography",
+      "use": "Warm portraits, lifestyle and travel shots",
+      "prompt": "Golden hour photography, warm low sun as backlight with a soft rim glow on hair and edges, gentle lens flare, 85mm lens at f/1.8, creamy background blur, amber and honey tones, soft shadows, natural candid mood, high detail"
+    },
+    {
+      "id": "film-noir",
+      "name": "Film Noir",
+      "cat": "Photography",
+      "use": "Dramatic black and white scenes with mystery",
+      "prompt": "Black and white film noir photography, hard single-source lighting, deep black shadows, venetian blind shadow stripes, high contrast, visible silver film grain, 1940s detective movie mood, dramatic low camera angle, smoke drifting in the light beams"
+    },
+    {
+      "id": "35mm-analog",
+      "name": "35mm Analog Film",
+      "cat": "Photography",
+      "use": "Nostalgic everyday photos with a film look",
+      "prompt": "35mm analog film photograph, color negative film look with soft pastel highlights and slightly faded shadows, fine natural grain, gentle halation around bright areas, slightly imperfect focus, warm nostalgic color cast, candid snapshot framing, 1990s point-and-shoot camera feel"
+    },
+    {
+      "id": "instant-photo",
+      "name": "Instant Photo",
+      "cat": "Photography",
+      "use": "Casual retro snapshots with a white frame",
+      "prompt": "Instant film photograph with a thick white border frame, soft focus, washed out colors with a slight green and yellow tint, low contrast, direct on-camera flash, light leaks at the edges, casual candid moment, 1980s instant camera look"
+    },
+    {
+      "id": "fashion-editorial",
+      "name": "Fashion Editorial",
+      "cat": "Photography",
+      "use": "Polished magazine-style portraits and product looks",
+      "prompt": "High-end fashion editorial photography, clean lighting from a large softbox with subtle fill, crisp detail, confident pose, bold styling, muted luxury color palette, medium format camera look, magazine cover quality, sharp focus on the subject"
+    },
+    {
+      "id": "dark-and-moody",
+      "name": "Dark and Moody",
+      "cat": "Photography",
+      "use": "Quiet, intimate scenes and food or product shots",
+      "prompt": "Low-key moody photography, a single soft window light from the side, deep shadows covering most of the frame, rich dark tones of brown, forest green and charcoal, matte finish, quiet intimate atmosphere, fine detail in the lit areas, slight vignette"
+    },
+    {
+      "id": "tilt-shift",
+      "name": "Tilt-Shift Miniature",
+      "cat": "Photography",
+      "use": "Making real scenes look like tiny toy models",
+      "prompt": "Tilt-shift miniature photography, viewed from high above at an angle, a very narrow band of sharp focus with strong blur at the top and bottom, boosted color saturation, tiny toy-like scale model look, bright daylight, crisp small details"
+    },
+    {
+      "id": "double-exposure",
+      "name": "Double Exposure",
+      "cat": "Photography",
+      "use": "Artistic portraits, posters and book covers",
+      "prompt": "Double exposure photography, the side-profile silhouette of the main subject filled with a second image of a misty pine forest and flying birds, clean white background, soft blending at the edges, monochrome with a hint of cool blue, elegant and minimal"
+    },
+    {
+      "id": "neon-night",
+      "name": "Neon Night Photo",
+      "cat": "Photography",
+      "use": "City nights, music covers and moody portraits",
+      "prompt": "Night photography lit by neon lights, glowing pink, cyan and purple light reflecting on wet surfaces and glass, shallow depth of field with soft bokeh lights, deep blue shadows, light rain, cinematic urban mood, slight film grain"
+    },
+    {
+      "id": "classical-oil",
+      "name": "Classical Oil Painting",
+      "cat": "Painting",
+      "use": "Timeless portraits with an old master feel",
+      "prompt": "Classical baroque oil painting, strong chiaroscuro with warm light falling from one side, deep umber and black background, rich glazes, fine visible brushwork, cracked varnish texture on canvas, old master portrait composition, 17th century Dutch golden age mood"
+    },
+    {
+      "id": "impressionism",
+      "name": "Impressionism",
+      "cat": "Painting",
+      "use": "Light-filled gardens, streets and landscapes",
+      "prompt": "Impressionist oil painting, short broken brushstrokes, dappled sunlight, soft blurred edges, bright pastel palette of lilac, sky blue, rose and lemon yellow, visible canvas texture, painted outdoors feel, light and color matter more than detail, late 19th century French style"
+    },
+    {
+      "id": "watercolor",
+      "name": "Watercolor",
+      "cat": "Painting",
+      "use": "Soft, airy art for cards, invitations and prints",
+      "prompt": "Loose watercolor painting, transparent washes that bleed into each other, soft wet-on-wet edges, white paper showing through as highlights, light pencil underdrawing, gentle muted palette, small paint splashes and blooms, cold press paper texture, airy and fresh"
+    },
+    {
+      "id": "gouache",
+      "name": "Gouache",
+      "cat": "Painting",
+      "use": "Retro travel posters and cozy flat-color scenes",
+      "prompt": "Gouache painting, flat opaque matte color, simplified shapes with soft dry-brush edges, warm retro palette of mustard, teal, coral and cream, visible brush texture, mid-century travel illustration feel, clear light and shadow shapes, no outlines"
+    },
+    {
+      "id": "impasto",
+      "name": "Impasto Palette Knife",
+      "cat": "Painting",
+      "use": "Bold, textured wall art with thick paint",
+      "prompt": "Thick impasto oil painting made with a palette knife, heavy raised ridges of paint, bold confident strokes, vivid saturated color, strong texture catching the light, slightly abstracted forms, energetic and expressive"
+    },
+    {
+      "id": "ink-wash",
+      "name": "Ink Wash",
+      "cat": "Painting",
+      "use": "Calm, minimal art with lots of empty space",
+      "prompt": "East Asian ink wash painting, black ink in soft grey gradations on rice paper, a few confident brushstrokes, large areas of empty space, minimal detail, one small red accent, calm and meditative, visible paper fibre and ink bleed"
+    },
+    {
+      "id": "ukiyo-e",
+      "name": "Ukiyo-e Woodblock",
+      "cat": "Painting",
+      "use": "Japanese print look for posters and decor",
+      "prompt": "Japanese ukiyo-e woodblock print, flat areas of muted indigo, ochre and soft red, bold black contour lines, visible wood grain texture, subtle paper fibre, simplified shapes, decorative patterns on clothing, Edo period print style"
+    },
+    {
+      "id": "pointillism",
+      "name": "Pointillism",
+      "cat": "Painting",
+      "use": "Shimmering scenes built from tiny dots",
+      "prompt": "Pointillist painting made entirely of tiny separate dots of pure color, optical color mixing, luminous shimmering light, complementary colors placed side by side, calm formal composition, edges formed only by dots, late 19th century neo-impressionist style"
+    },
+    {
+      "id": "cubism",
+      "name": "Cubism",
+      "cat": "Painting",
+      "use": "Abstract, geometric takes on people and objects",
+      "prompt": "Cubist painting, the subject broken into flat angular planes seen from several viewpoints at once, overlapping geometric facets, muted palette of ochre, grey, brown and dusty blue, bold dark contour lines, collage-like texture, early 20th century modern art style"
+    },
+    {
+      "id": "surrealism",
+      "name": "Surrealism",
+      "cat": "Painting",
+      "use": "Dreamlike, impossible scenes that still look real",
+      "prompt": "Surrealist painting, dreamlike scene with impossible elements such as floating objects and melting forms, long shadows on a vast empty plain, smooth precise oil technique, clear blue sky fading to a warm horizon, strange quiet mood, sharp realistic detail in an unreal setting"
+    },
+    {
+      "id": "storybook",
+      "name": "Children's Storybook",
+      "cat": "Illustration",
+      "use": "Picture books, kids content and gentle scenes",
+      "prompt": "Children's storybook illustration, soft rounded shapes, warm cozy palette, gentle textured brushes like gouache and colored pencil, friendly characters with simple faces, soft lighting, handmade feel, whimsical small details, picture book page composition"
+    },
+    {
+      "id": "flat-vector",
+      "name": "Flat Vector",
+      "cat": "Illustration",
+      "use": "Websites, apps, slides and explainer graphics",
+      "prompt": "Flat vector illustration, clean geometric shapes, no outlines, solid color fills with a limited palette of five harmonious colors, simple subtle shadows, minimal detail, balanced modern composition, smooth curves, website hero illustration style"
+    },
+    {
+      "id": "line-art",
+      "name": "Minimal Line Art",
+      "cat": "Illustration",
+      "use": "Logos, tattoos, wall prints and clean icons",
+      "prompt": "Minimal continuous line art, a single thin black line on a clean off-white background, elegant flowing contour, no shading and no fill, lots of empty space, simple and modern, one small accent shape in muted terracotta"
+    },
+    {
+      "id": "pencil-sketch",
+      "name": "Pencil Sketch",
+      "cat": "Illustration",
+      "use": "Hand-drawn studies and concept sketches",
+      "prompt": "Graphite pencil sketch on textured sketchbook paper, loose construction lines still visible, cross-hatching for shadows, varied line weight, soft smudged shading, unfinished edges fading into the paper, realistic proportions, artist study feel"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal Drawing",
+      "cat": "Illustration",
+      "use": "Dramatic, expressive portraits and figures",
+      "prompt": "Charcoal drawing on toned grey paper, bold dark strokes, soft smudged shadows, white chalk highlights, dramatic contrast of light and dark, rough expressive marks, visible paper grain, life-drawing studio style"
+    },
+    {
+      "id": "comic-book",
+      "name": "Comic Book",
+      "cat": "Illustration",
+      "use": "Action scenes, heroes and bold posters",
+      "prompt": "American comic book art, bold black ink outlines, dynamic camera angle, flat bright colors with halftone dot shading, strong shadows in solid black, printed paper texture, classic superhero comic panel style, no speech bubbles"
+    },
+    {
+      "id": "colored-pencil",
+      "name": "Colored Pencil",
+      "cat": "Illustration",
+      "use": "Soft, detailed drawings with a handmade touch",
+      "prompt": "Colored pencil drawing, layered waxy strokes with visible direction, soft blended gradients, white paper grain showing through, warm gentle palette, careful realistic detail, light hand-drawn outlines, sketchbook illustration feel"
+    },
+    {
+      "id": "grainy-editorial",
+      "name": "Grainy Editorial",
+      "cat": "Illustration",
+      "use": "Blog headers, magazine features and newsletters",
+      "prompt": "Modern editorial illustration, simplified figures with long limbs and small heads, flat shapes with grainy airbrush shading, limited palette of deep blue, warm orange, cream and pink, strong light and shadow shapes, noise texture, magazine feature artwork style"
+    },
+    {
+      "id": "isometric",
+      "name": "Isometric",
+      "cat": "Illustration",
+      "use": "Tech diagrams, rooms, maps and product scenes",
+      "prompt": "Isometric illustration at a 30 degree angle, the scene shown as a small cutaway room, clean lines, soft pastel colors, simple smooth shading, tiny tidy details, even lighting, no perspective distortion, plain light background"
+    },
+    {
+      "id": "sticker",
+      "name": "Die-Cut Sticker",
+      "cat": "Illustration",
+      "use": "Stickers, emojis, merch and chat reactions",
+      "prompt": "Die-cut sticker illustration, cute simplified subject, thick white border around the whole shape, bold clean outlines, bright flat colors with simple cel shading, slight glossy highlight, small drop shadow, plain light grey background"
+    },
+    {
+      "id": "anime",
+      "name": "Modern Anime",
+      "cat": "Anime and Cartoon",
+      "use": "Characters, avatars and key visuals",
+      "prompt": "Modern anime illustration, clean sharp line art, cel shading with crisp shadow shapes, large expressive eyes, detailed hair with glossy highlights, vibrant color, soft glowing light and bloom, detailed background, high quality key visual style"
+    },
+    {
+      "id": "retro-anime",
+      "name": "90s Retro Anime",
+      "cat": "Anime and Cartoon",
+      "use": "Nostalgic lo-fi scenes and album covers",
+      "prompt": "1990s retro anime screenshot, hand-painted cel animation look, slightly muted colors, soft film grain and slight blur, thick line art, simple two-tone shading, painted background, old television broadcast feel, nostalgic late night anime mood"
+    },
+    {
+      "id": "painted-anime-film",
+      "name": "Painted Anime Film",
+      "cat": "Anime and Cartoon",
+      "use": "Cozy, nostalgic scenes with lush backgrounds",
+      "prompt": "Hand-painted anime film style, lush watercolor and gouache backgrounds with rich greens and soft blue skies, big fluffy clouds, simple gentle character designs with small features, warm natural light, cozy lived-in details, peaceful nostalgic feeling"
+    },
+    {
+      "id": "manga",
+      "name": "Manga",
+      "cat": "Anime and Cartoon",
+      "use": "Black and white comic pages and character art",
+      "prompt": "Black and white manga art, crisp ink line work, screentone dot shading, strong contrast, expressive eyes, detailed hair, clean white highlights, single panel composition, no speech bubbles and no lettering"
+    },
+    {
+      "id": "chibi",
+      "name": "Chibi",
+      "cat": "Anime and Cartoon",
+      "use": "Cute mascots, stickers and profile pictures",
+      "prompt": "Chibi character art, tiny body with an oversized head, huge sparkling eyes, simple rounded hands and feet, cute happy expression, clean line art, soft pastel colors, light cel shading, simple background with small stars and hearts"
+    },
+    {
+      "id": "rubber-hose",
+      "name": "1930s Cartoon",
+      "cat": "Anime and Cartoon",
+      "use": "Vintage mascots and playful retro animation",
+      "prompt": "1930s rubber hose cartoon style, black and white with soft grey tones, characters with bendy noodle-like limbs, pie-cut eyes and white gloves, thick round outlines, bouncy pose, old film grain and scratches, vintage animation frame"
+    },
+    {
+      "id": "tv-cartoon",
+      "name": "Modern TV Cartoon",
+      "cat": "Anime and Cartoon",
+      "use": "Fun characters, kids channels and explainers",
+      "prompt": "Modern TV cartoon style, thick even outlines, simple geometric character shapes, flat bright colors, minimal shading, exaggerated friendly expressions, clean simple background shapes, playful and bold, 2D animated series frame"
+    },
+    {
+      "id": "webtoon",
+      "name": "Webtoon",
+      "cat": "Anime and Cartoon",
+      "use": "Romance and drama scenes, web comic panels",
+      "prompt": "Webtoon digital comic style, clean thin line art, soft gradient cel shading, attractive stylized characters, soft glowing light with pastel tones, simple blurred background, polished digital finish, romance drama scene mood"
+    },
+    {
+      "id": "3d-animated-film",
+      "name": "3D Animated Film",
+      "cat": "3D and Digital",
+      "use": "Family-movie characters and heartwarming scenes",
+      "prompt": "3D animated feature film style, stylized characters with large expressive eyes and soft rounded features, detailed fabric and hair, warm cinematic lighting with soft bounce light, gentle subsurface glow on skin, shallow depth of field, rich color, polished high-end render"
+    },
+    {
+      "id": "claymation",
+      "name": "Claymation",
+      "cat": "3D and Digital",
+      "use": "Handmade stop-motion look with lots of charm",
+      "prompt": "Stop-motion claymation style, everything hand-sculpted from modelling clay, visible fingerprints and small imperfections, slightly uneven shapes, miniature handmade set, soft studio lighting, shallow depth of field, warm playful colors"
+    },
+    {
+      "id": "low-poly",
+      "name": "Low Poly",
+      "cat": "3D and Digital",
+      "use": "Game art, wallpapers and geometric scenes",
+      "prompt": "Low poly 3D art, the whole scene built from large flat triangular facets, sharp edges, flat shaded faces in a soft gradient palette, simple clean geometry, gentle directional light, minimal detail, plain gradient background"
+    },
+    {
+      "id": "voxel",
+      "name": "Voxel Art",
+      "cat": "3D and Digital",
+      "use": "Blocky game worlds and tiny dioramas",
+      "prompt": "Voxel art, everything built from small 3D cubes, blocky stepped shapes, bright clean colors, isometric camera angle, soft ambient occlusion shadows, a tiny diorama on a floating square base, plain pastel background"
+    },
+    {
+      "id": "pixel-art",
+      "name": "Pixel Art",
+      "cat": "3D and Digital",
+      "use": "Retro game scenes, sprites and avatars",
+      "prompt": "16-bit pixel art, crisp square pixels with no blur, limited palette of about 32 colors, dithering for shading, clear readable silhouettes, side view scene, retro console game style, clean pixel-perfect edges"
+    },
+    {
+      "id": "soft-3d",
+      "name": "Soft 3D Render",
+      "cat": "3D and Digital",
+      "use": "App icons, landing pages and friendly mascots",
+      "prompt": "Soft 3D render in a cute minimal style, smooth matte clay-like material, rounded puffy shapes, pastel colors, soft diffused studio lighting with gentle shadows, simplified details, clean pastel background, friendly app illustration look"
+    },
+    {
+      "id": "concept-art",
+      "name": "Fantasy Concept Art",
+      "cat": "3D and Digital",
+      "use": "Epic worlds, game key art and book covers",
+      "prompt": "Digital fantasy concept art, painterly brushwork, epic atmosphere with dramatic light rays and mist, rich detailed environment, strong sense of depth and scale, cinematic composition, jewel-toned colors with glowing accents, professional game key art quality"
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch Art",
+      "cat": "3D and Digital",
+      "use": "Edgy covers, tech themes and music visuals",
+      "prompt": "Glitch art, digital distortion with RGB channel splitting, horizontal scan line tears, pixel sorting streaks, datamosh blocks, noise and static, bright cyan, magenta and electric blue on a dark background, corrupted video frame look"
+    },
+    {
+      "id": "vaporwave",
+      "name": "Vaporwave",
+      "cat": "Retro and Sci-Fi",
+      "use": "Dreamy retro internet art and wallpapers",
+      "prompt": "Vaporwave aesthetic, pastel pink, purple and teal palette, sunset gradient sky, checkerboard floor grid, a marble statue bust and palm trees as props, soft glow, retro 1990s computer graphics feel, dreamy and nostalgic, slight VHS noise"
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "cat": "Retro and Sci-Fi",
+      "use": "1980s neon posters, covers and banners",
+      "prompt": "Synthwave retro 1980s style, glowing neon grid stretching to the horizon, a huge striped sunset sun, hot pink, purple and electric blue, chrome reflections, dark silhouettes, light bloom and scan lines, retro sci-fi poster mood"
+    }
+  ]
+}
